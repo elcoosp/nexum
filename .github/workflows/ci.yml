@@ -102,7 +102,7 @@ jobs:
             --all-features --fail-under-lines 100 --lcov --output-path lcov-gate.info
       - name: Full workspace coverage report
         run: cargo llvm-cov --workspace --all-features --lcov --output-path lcov.info
-      - uses: codecov/codecov-action@v7.1.1
+      - uses: codecov/codecov-action@v7.2.0
         with:
           files: lcov.info
           token: ${{ secrets.CODECOV_TOKEN }}
