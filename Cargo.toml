@@ -9,6 +9,7 @@ members = [
     "nexum-xilem",
     "nexum-dioxus",
     "nexum-leptos",
+    "nexum-nsh",
 ]
 # `nexum-gpui` is intentionally not a workspace member: it tracks Zed's `main`
 # branch through a git dependency, which is far too heavy for routine CI.
@@ -49,6 +50,9 @@ floem = "0.2.0"
 leptos = { version = "0.9.0-rc1", default-features = false }
 crossbeam-channel = "0.5.17"
 xilem = "0.4.0"
+# Native Shell core (deep-link declaration, filtering and `open` events).
+# Pinned to the minor line: the `nsh-core` API has no stability promise yet.
+nsh-core = "=0.12.0"
 dioxus = { version = "0.7.10", features = ["desktop"] }
 dioxus-desktop = "0.7.10"
 # MUST stay aligned with the tao version required by dioxus-desktop (0.34):

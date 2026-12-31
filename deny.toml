@@ -51,7 +51,10 @@ skip-tree = []
 unknown-registry = "deny"
 unknown-git = "deny"
 allow-registry = ["https://github.com/rust-lang/crates.io-index"]
-allow-git = []
+allow-git = [
+  # navi-router-core (available only on git; nexum-nsh's `navi` feature).
+  "https://github.com/elcoosp/navi",
+]
 
 [advisories]
 version = 2

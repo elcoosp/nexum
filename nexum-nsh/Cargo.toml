@@ -1,0 +1,31 @@
+[package]
+documentation = "https://nexum-rs.vercel.app"
+
+name = "nexum-nsh"
+description = "Native Shell (NSH) adapter for nexum deep linking"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords = ["reactive", "nsh", "ui", "state", "framework"]
+categories.workspace = true
+readme = "README.md"
+
+[dependencies]
+nexum-core = { path = "../nexum-core", version = "0.3.0" }
+async-channel = { workspace = true }
+nsh-core = { workspace = true }
+url = { workspace = true }
+navi-router-core = { git = "https://github.com/elcoosp/navi", optional = true }
+
+[features]
+default = []
+# Exposes `location_from(links, url)`, turning an NSH link into a rebased
+# `navi_router_core::Location`.
+navi = ["dep:navi-router-core"]
+
+[lints]
+workspace = true
